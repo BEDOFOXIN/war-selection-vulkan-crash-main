@@ -1,0 +1,11 @@
+# local artifacts
+*.zip
+*.7z
+*.dmp
+*.etl
+renderer-backup/
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store

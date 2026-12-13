@@ -1,0 +1,1111 @@
+Log cleared in thread 27344 at Europe/Moscow timezone Sun Dec 13 19:26:15 2026
+
+2026-12-13 16:26:15 Engine run: pid=13876 created=134416527750835215
+2026-12-13 16:26:15 Prepare to parse command lines argument
+2026-12-13 16:26:15 Command line arguments parsed
+2026-12-13 16:26:15 	language: ru
+2026-12-13 16:26:15 	external platform: st
+2026-12-13 16:26:15 Owner: st_<redacted>
+2026-12-13 16:26:15 Engine Version: 297
+2026-12-13 16:26:15 Build Number: 13707
+2026-12-13 16:26:15 CPU: AMD Ryzen 5 9600X 6-Core Processor             
+2026-12-13 16:26:15 CPU capabilities: sse, sse2, sse3, ssse3, sse4.1, sse4.2, aes, popcnt, fma, avx, f16c, avx2, bmi1, bmi2, avx512f
+2026-12-13 16:26:15 Graphics adapter info:
+2026-12-13 16:26:15 Finalizing wmi
+2026-12-13 16:26:15 Finalizing wmi
+2026-12-13 16:26:15 	acquired:
+2026-12-13 16:26:15 	NVIDIA GeForce RTX 5060 Ti driver version: 32.0.16.1088, driver date: 20260722000000.000000-000
+2026-12-13 16:26:15 	AMD Radeon(TM) Graphics driver version: 32.0.21036.18, driver date: 20251112000000.000000-000
+2026-12-13 16:26:15 Total RAM: 33377591296. Available RAM 22907641856. Total page file 36598816768. Available page file 18870898688
+2026-12-13 16:26:15 Heap is OK
+2026-12-13 16:26:15 Monitors info:
+2026-12-13 16:26:15 	Универсальный монитор PnP width: 0, height: 0
+2026-12-13 16:26:15 	Монитор по умолчанию width: 0, height: 0
+2026-12-13 16:26:15 Foreign code report: debugger: no, code section: unknown, text hash: 2781212707508305005, foreign modules (42): [C:\WINDOWS\SYSTEM32\ntdll.dll] [C:\WINDOWS\System32\KERNEL32.DLL] [C:\WINDOWS\System32\KERNELBASE.dll] [C:\WINDOWS\System32\WS2_32.dll] [C:\WINDOWS\System32\ucrtbase.dll] [C:\WINDOWS\System32\ADVAPI32.dll] [C:\WINDOWS\SYSTEM32\OPENGL32.dll] [C:\WINDOWS\System32\RPCRT4.dll] [C:\WINDOWS\System32\msvcrt.dll] [C:\WINDOWS\System32\CRYPT32.dll] [C:\WINDOWS\System32\sechost.dll] [C:\WINDOWS\System32\USER32.dll] [C:\WINDOWS\System32\SHELL32.dll] [C:\WINDOWS\System32\win32u.dll] [C:\WINDOWS\System32\msvcp_win.dll] [C:\WINDOWS\System32\GDI32.dll] [C:\WINDOWS\System32\gdi32full.dll] [C:\WINDOWS\System32\WINTRUST.dll] [C:\WINDOWS\SYSTEM32\VERSION.dll] [C:\WINDOWS\System32\combase.dll] [C:\WINDOWS\System32\ole32.dll] [C:\WINDOWS\System32\OLEAUT32.dll] [C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL] [C:\WINDOWS\SYSTEM32\GLU32.dll] [C:\WINDOWS\SYSTEM32\AVRT.dll] [C:\WINDOWS\SYSTEM32\WINMM.dll] [C:\WINDOWS\SYSTEM32\CRYPTBASE.DLL] [C:\WINDOWS\SYSTEM32\dxcore.dll] [C:\WINDOWS\System32\IMM32.DLL] [C:\WINDOWS\SYSTEM32\MSASN1.dll] [C:\WINDOWS\System32\bcryptprimitives.dll] [C:\Program Files (x86)\Steam\gameoverlayrenderer64.dll] [C:\WINDOWS\System32\PSAPI.DLL] [C:\WINDOWS\SYSTEM32\CFGMGR32.dll] [C:\WINDOWS\SYSTEM32\ntmarta.dll] [C:\WINDOWS\SYSTEM32\icu.dll] [C:\WINDOWS\SYSTEM32\kernel.appcore.dll] [C:\WINDOWS\System32\clbcatq.dll] [C:\WINDOWS\SYSTEM32\amsi.dll] [C:\WINDOWS\SYSTEM32\USERENV.dll] [C:\WINDOWS\SYSTEM32\profapi.dll] [C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpOav.dll], system-named modules from the game folder (1): [C:\Program Files (x86)\Steam\steamapps\common\War Selection\VCRUNTIME140.dll]
+2026-12-13 16:26:15 OS: Windows 8 or greater build 10.0.26300
+2026-12-13 16:26:15 System info log done
+2026-12-13 16:26:15 Application start
+2026-12-13 16:26:15 Prepare window
+2026-12-13 16:26:15 Display state: on
+2026-12-13 16:26:16 Requested renderer: 3; active renderer: 3; Vulkan probe: 1; fallback reason: none
+2026-12-13 16:26:16 GLFW monitors:
+2026-12-13 16:26:16 Monitor 0:
+2026-12-13 16:26:16 	Name: Generic PnP Monitor
+2026-12-13 16:26:16 	Video mode: 1920x1080 @ 60
+2026-12-13 16:26:16 	Content scale: 1, 1
+2026-12-13 16:26:16 	Position: 0, 0
+2026-12-13 16:26:16 	Work area: 1920x1080 @ (0, 0)
+2026-12-13 16:26:16 Monitor 1:
+2026-12-13 16:26:16 	Name: Generic PnP Monitor
+2026-12-13 16:26:16 	Video mode: 2560x1440 @ 60
+2026-12-13 16:26:16 	Content scale: 1, 1
+2026-12-13 16:26:16 	Position: -2560, -193
+2026-12-13 16:26:16 	Work area: 2560x1440 @ (-2560, -193)
+2026-12-13 16:26:16 Creating the window full screen right away: 1920x1081 at 0,0
+2026-12-13 16:26:16 Creating the window: 1920x1081
+2026-12-13 16:26:16 Window created
+2026-12-13 16:26:16 Placing the window at 0,0
+2026-12-13 16:26:16 Window placed, cursor captured
+2026-12-13 16:26:16 Wait for release data arrival
+2026-12-13 16:26:16 Launcher process observation: pid=11988 alive (responsiveness unknown)
+2026-12-13 16:26:16 Lag diagnostics enabled: gen/lagDiagnostics.log
+2026-12-13 16:26:16 Application constructed and inited
+2026-12-13 16:26:16 Run main loop
+2026-12-13 16:26:16 Try to reach launcher at 127.0.0.1: 52462 , attempt: 1 , process: pid=11988 alive (responsiveness unknown)
+2026-12-13 16:26:16 Release data arrived, proceed with loading
+2026-12-13 16:26:16 Content CDN base: https://warselection-a.akamaihd.net/nocontent/
+2026-12-13 16:26:17 Vulkan adapter=NVIDIA GeForce RTX 5060 Ti driver=NVIDIA info=610.88 driverVersion=2559967232
+2026-12-13 16:26:17 Vulkan extended dynamic state feature enabled
+2026-12-13 16:26:17 Vulkan presentation pacing: present wait
+2026-12-13 16:26:17 Render threads: true
+2026-12-13 16:26:17 Gpu identity:  | GL version:  | skeletons: SSBO
+2026-12-13 16:26:17 Finalizing wmi
+2026-12-13 16:26:17 Presentation 0: before finish
+2026-12-13 16:26:17 Presentation 0: after finish
+2026-12-13 16:26:17 Presentation 0: before swapBuffers
+2026-12-13 16:26:17 Presentation 0: after swapBuffers
+2026-12-13 16:26:17 Creating render platform
+2026-12-13 16:26:17 Init game render
+2026-12-13 16:26:17 Available devices:
+2026-12-13 16:26:17 OpenAL Soft on 24G2W1G4 (NVIDIA High Definition Audio)
+2026-12-13 16:26:17 OpenAL Soft on DEXP DQ27N2 (NVIDIA High Definition Audio)
+2026-12-13 16:26:17 OpenAL Soft on Динамики (Razer Kraken Ultimate)
+2026-12-13 16:26:17 Initialized device name: OpenAL Soft
+2026-12-13 16:26:17 ALC_EXT_disconnect: 1
+2026-12-13 16:26:17 ALC_SOFT_reopen_device: 1
+2026-12-13 16:26:17 ALC_SOFT_HRTF: 1
+2026-12-13 16:26:17 AL_SOFT_direct_channels: 1
+2026-12-13 16:26:17 AL Version: 1.1 ALSOFT 1.25.2
+2026-12-13 16:26:17 RenderGame constructed
+2026-12-13 16:26:17 Currency requested from launcher
+2026-12-13 16:26:17 Friends requested from launcher
+2026-12-13 16:26:17 Lobby scripts are not ready yet
+2026-12-13 16:26:17 
+2026-12-13 16:26:17 Startup
+2026-12-13 16:26:17 Language = ru
+2026-12-13 16:26:17 Start loading project 'WarSelection'
+2026-12-13 16:26:17 Lobby scripts ready. enabled: 0 ticket: 1 canEnter: 1
+2026-12-13 16:26:17 Friends list from launcher: 134 friends, crc 16869815953332237526
+2026-12-13 16:26:17 Friends list differs from the known one, storing 134 friends
+2026-12-13 16:26:18 UI style sheet /Projects/WarSelection/styles.json is ready: 605 styles, 266 fonts
+2026-12-13 16:26:18 Friends api stored 134 friends
+2026-12-13 16:26:18 Friends api returned 25 public contacts
+2026-12-13 16:26:18 Entering messenger with 25 contacts
+2026-12-13 16:26:18 Try to enter to messenger server
+2026-12-13 16:26:18 Connected to messenger server, waiting for its answer
+2026-12-13 16:26:18 Project loaded
+2026-12-13 16:26:18 Game Version: 297.4028.9c3e0bda43a2a73e_29234.13707
+2026-12-13 16:26:18 Successfully entered to messenger server
+2026-12-13 16:26:18 Onnx dll path: C:\Program Files (x86)\Steam\steamapps\common\War Selection\onnxruntime.dll
+2026-12-13 16:26:18 Onnx dll path: C:\Program Files (x86)\Steam\steamapps\common\War Selection\onnxruntime.dll
+2026-12-13 16:26:20 Info: rebuilding the window, full screen: true, main thread step: game input for 34 ms, last window transition: 0x14fe queue remove
+2026-12-13 16:26:20 Switch full screen: true
+2026-12-13 16:26:20 Switch full screen skipped: already there
+2026-12-13 16:26:20 Add task to start session demo
+2026-12-13 16:26:20 Demo seed = 1797179180
+2026-12-13 16:26:20 Decal atlases: 4 candidates, 4 source files
+2026-12-13 16:26:20 Billboard atlases: 1 candidate billboards, 1 source files
+2026-12-13 16:26:20 Loopback session created
+2026-12-13 16:26:20 Decal atlases: admitted 0 decals within 0 RGBA bytes
+2026-12-13 16:26:20 Decal atlases: assembled 0 material pages for 0 decals; RGBA source bytes 0
+2026-12-13 16:26:20 Match dependency root 1648022474171081, published Lua mods 10
+2026-12-13 16:26:20 Gameplay session created with version 297.4028.9c3e0bda43a2a73e_29234.13707
+2026-12-13 16:26:20 Using map generator
+2026-12-13 16:26:20 Using gameplay map generator: T1KvZeyfjb0_19
+2026-12-13 16:26:20 Using gameplay modifications: NydmBBD9kr6_7, sicpCjwFVT9_18, s03TBDxfi55_7, JnHcuvqS6ga_12, OLMsqKtYQJ7_17
+2026-12-13 16:26:20 Session is initialized
+2026-12-13 16:26:20 Controlled player: 0
+2026-12-13 16:26:20 Try to enter to lobby
+2026-12-13 16:26:20 Connected to lobby, waiting for its answer
+2026-12-13 16:26:21 Successfully entered to lobby
+2026-12-13 16:26:26 Billboard atlases: planned 0 pages, 0 source files, 0 RGBA bytes (+ mipmaps)
+2026-12-13 16:26:28 Session gameplay sets: unitTypes=152, envTypes=60, projectileTypes=51, researches=156, upgrades=313, buildRules=122, auras=6, terrainLayers=5
+2026-12-13 16:26:28 Waiting for start
+2026-12-13 16:26:28 Using visual map generator: 2mblNMWIsnh_3
+2026-12-13 16:26:34 Using visual modifications: dKsZBCbnhVf_7, mCpWa2x0F7i_9, XmQ2bFO4RWa_8
+2026-12-13 16:26:34 Init visual mods
+2026-12-13 16:26:34 Gameplay readiness waits for the first complete scene frame
+2026-12-13 16:26:34 Session visual sets: unitTypes=152, envTypes=60, projectileTypes=51, decorTypes=6, unitSkins=249, envSkins=100, particleTypes=1085, emitters=1212, emitterGroups=971, appearances=1814, buildRules=122, researches=17, upgrades=38, selectionTypes=1, buffs=1, statusBars=26
+2026-12-13 16:26:34 Session visual content sets: models=1731, skeletons=446, textures=1040, images=962, atlases=13, billboards=25, billboards3D=23, interfaceBillboards=0, decals=51, cubeMaps=1, terrains=1, targets=1, precipitations=1, diagrams=0, lenses=1, droplets=2, texts=0, omniLights=16, spotLights=0
+2026-12-13 16:26:36 Session scene is complete 16409 ms after the session was created
+2026-12-13 16:26:36 Scene frame is complete, gameplay readiness reported
+2026-12-13 16:26:36 Gameplay simulation works on its own thread
+2026-12-13 16:26:40 Session scene has settled 2317 ms after it was complete, 18727 ms after the session was created; frames that lacked something in between: 21
+2026-12-13 16:27:44 Full screen window minimized: focus is gone
+2026-12-13 16:41:37 Renderer recovery source unavailable: type=14 token=0 operation=patch owner= registeredAt=Grass.cpp:143 reason=patch journal limit reached [[i]]
+2026-12-13 17:00:44 Full screen window is above all again, cursor captured
+2026-12-13 17:00:48 Full screen window minimized: focus is gone
+2026-12-13 17:02:39 Full screen window is above all again, cursor captured
+2026-12-13 17:03:09 Full screen window minimized: focus is gone
+2026-12-13 17:03:49 Full screen window is above all again, cursor captured
+2026-12-13 17:04:16 Try start match finding (mode=1)
+2026-12-13 17:04:16 Match finding started (mode=1, size=0)
+2026-12-13 17:05:11 Match finding stop (reason=2)
+2026-12-13 17:05:11 Lobby session 2c410ae3acc12774 start
+2026-12-13 17:05:11 Add task to start session network
+2026-12-13 17:05:11 Session closed with reason 0
+2026-12-13 17:05:11 Session terminated (reason = 0)
+2026-12-13 17:05:11 Decal atlases: 4 candidates, 4 source files
+2026-12-13 17:05:11 Billboard atlases: 1 candidate billboards, 1 source files
+2026-12-13 17:05:11 Network session created
+2026-12-13 17:05:11 Match server address - europe|1uYpzHZGhAkFwvcEwHABGnwtahdqTVAwscPJ1ECkPcydYjfn3JKrlazbSZRptz1S
+2026-12-13 17:05:11 Match ticket - 4977ab70d30e0446788e4548677f0370e6e4f04f
+2026-12-13 17:05:11 Gameplay session created with version 297.4028.9c3e0bda43a2a73e_29234.13707
+2026-12-13 17:05:12 Decal atlases: admitted 0 decals within 0 RGBA bytes
+2026-12-13 17:05:12 Decal atlases: assembled 0 material pages for 0 decals; RGBA source bytes 0
+2026-12-13 17:05:12 Billboard atlases: planned 0 pages, 0 source files, 0 RGBA bytes (+ mipmaps)
+2026-12-13 17:05:12 Connected to europe|1uYpzHZGhAkFwvcEwHABGnwtahdqTVAwscPJ1ECkPcydYjfn3JKrlazbSZRptz1S
+2026-12-13 17:05:12 Using map generator
+2026-12-13 17:05:12 Using gameplay map generator: jlNaPNHzPW2_12
+2026-12-13 17:05:12 Using gameplay modifications: Ns3S1C2u1ti_3, sicpCjwFVT9_18, t0RdMqvHcB9_16, PqR6QgyQlHb_5, JnHcuvqS6ga_12, KgbndOUtoob_11, fIoO5t44ONj_10, NydmBBD9kr6_7, ElhWb6xYoj7_7, GOkEjX0t3G0_19, 6gqH17D5rDl_6, X6OqsoSYnB2_18, lFMtjJTcyml_21, 3Pde611Zkqc_2, j8igMH4shZc_1, H0GMSbNnlg0_2, iZvDVNV7Aok_7, Rgi6rNgLAmd_6, QmBfycUvwsi_12, kdrDA746k9d_10, X1uVftqwjI9_3, PknWbweiKTj_8, BkorbliOBbj_7, osemAL0QGYe_11, WvyVbqp8LDf_17, jz0EOdJFAug_9, vUzAsp5omY9_17, Am5eQZtzjYd_13, vRqDl4do91e_20
+2026-12-13 17:05:12 Session is initialized
+2026-12-13 17:05:12 Controlled player: 6
+2026-12-13 17:05:17 Lua program /modsStorage/osemAL0QGYe_11-c8f263b3fee577ae.lua warning:
+	Using 'pairs' function
+	This function has unstable result and the order of the elements can be anything
+	This may lead to unsynchronised play amongst the different participants
+
+2026-12-13 17:05:17 Session gameplay sets: unitTypes=430, envTypes=202, projectileTypes=79, researches=156, upgrades=313, buildRules=122, auras=6, terrainLayers=5
+2026-12-13 17:05:17 Waiting for start
+2026-12-13 17:05:17 Using visual map generator: 2mblNMWIsnh_3
+2026-12-13 17:05:23 Main loop hiccup: 2030 ms, main thread step: mcp for 0 ms, render call: CPU skeleton preparation, last window transition: 0x14fe queue remove
+2026-12-13 17:05:28 Using visual modifications: wFs1okaN4Ng_5, i6wtqtGBgid_6, AfAIhxPztX1_31, fBB0HwHlfzd_36, dKsZBCbnhVf_7, mCpWa2x0F7i_9, mkrXH0nVJC7_9, VWZoanUldR4_8, up48OkgDf4d_3, HcFggfH8NV0_30, BPoKSILDqIl_7, uKeGCLnotPg_12, JDGR2Xa7qt5_1
+2026-12-13 17:05:28 Init visual mods
+2026-12-13 17:05:28 Gameplay readiness waits for the first complete scene frame
+2026-12-13 17:05:28 Session visual sets: unitTypes=430, envTypes=202, projectileTypes=79, decorTypes=6, unitSkins=790, envSkins=253, particleTypes=2235, emitters=2424, emitterGroups=2141, appearances=6623, buildRules=122, researches=17, upgrades=38, selectionTypes=1, buffs=1, statusBars=26
+2026-12-13 17:05:28 Session visual content sets: models=6469, skeletons=1006, textures=2528, images=1345, atlases=14, billboards=34, billboards3D=23, interfaceBillboards=0, decals=89, cubeMaps=1, terrains=1, targets=1, precipitations=1, diagrams=0, lenses=1, droplets=6, texts=0, omniLights=30, spotLights=0
+2026-12-13 17:05:28 Victory prediction: enabled=false teamMode=true matchmaking=1 replay=false passMap=960x960 ann=true model=asset-iUj6yecdjEe_2/victory/spatial
+2026-12-13 17:05:28 Minimap terrain full upload: 24 size 461 461 samples 256 nonBlack 256 opaque 256
+2026-12-13 17:05:29 Served outside the simulation by the living gameplay, at its boundary: session.gameplay.replayProcess
+2026-12-13 17:05:29 ANN uses DirectML adapter 0
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=103 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=275 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=277 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=241 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=242 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=105 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=278 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=243 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=106 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=279 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=244 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=107 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=280 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=281 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=246 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=108 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=282 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=283 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=248 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=109 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=284 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=249 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=110 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=285 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=250 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=111 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=286 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=251 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=252 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=287 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=112 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=288 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=253 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=256 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=290 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=254 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=113 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=289 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=255 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=291 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=114 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=258 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=292 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=115 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=259 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=116 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=293 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=294 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=117 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=20 token=295 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=22 token=118 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:31 Renderer recovery source unavailable: type=19 token=260 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=296 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=119 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=261 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=297 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=120 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=262 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=299 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=121 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=265 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=298 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=122 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=264 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=199 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=314 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=280 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=313 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=279 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=236 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=266 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=237 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=297 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=327 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=123 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=296 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=302 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=334 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=330 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=329 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=328 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=124 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=125 operation=register owner= registeredAt=Registrator.cpp:304 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=126 operation=register owner= registeredAt=Registrator.cpp:304 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=127 operation=register owner= registeredAt=Registrator.cpp:304 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=128 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=129 operation=register owner= registeredAt=Registrator.cpp:304 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=130 operation=register owner= registeredAt=Registrator.cpp:304 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=131 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=473 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=269 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=301 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=474 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=267 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=475 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=268 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=302 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=303 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=476 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=477 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=478 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=479 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=480 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=288 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Session scene is complete 20190 ms after the session was created
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=270 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=273 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=132 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=309 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=481 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=310 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=304 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=482 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=483 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=484 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=485 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=274 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=486 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=305 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=487 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=488 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=489 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=306 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=490 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=307 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=491 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=492 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=493 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=272 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=494 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=308 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=495 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Scene frame is complete, gameplay readiness reported
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=496 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=497 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=275 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=498 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=499 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=133 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=281 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=315 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=500 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=282 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=501 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=283 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=502 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=503 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=504 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=505 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=276 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=506 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=277 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=311 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=507 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=278 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=312 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=508 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=316 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=509 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=510 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=511 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=512 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=284 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=513 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=514 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=515 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=516 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=317 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=517 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=318 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=518 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=519 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=134 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=520 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=323 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=521 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=522 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=523 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=524 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=525 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=526 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=322 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=287 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=527 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=321 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=135 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=528 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=529 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=319 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=530 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=286 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=531 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=320 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=285 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=532 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=289 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=533 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=324 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=291 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=290 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=534 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=325 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=292 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=536 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=3 token=42 operation=register owner=water/asset-LLqCmINB9ge_3/default#surf/map.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=293 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=537 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=538 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=136 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=298 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=539 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=299 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=326 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=540 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=300 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=332 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=541 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=542 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=301 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=303 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=543 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=333 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=544 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=304 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=545 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=305 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=546 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=547 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=335 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=137 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=548 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=306 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=138 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=336 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=549 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=307 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=308 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=309 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=550 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=337 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=22 token=139 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=310 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=311 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=551 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=312 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=313 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=314 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=7 token=552 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=20 token=338 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=19 token=315 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=3 token=43 operation=register owner=textures/asset-fgT1peKsaC5_2/debug/line.png registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:32 Renderer recovery source unavailable: type=3 token=83 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=3 token=45 operation=register owner=units/asset-qPEWppPOPM5_7/1/townhall#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=553 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=554 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=555 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=556 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=3 token=46 operation=register owner=ui/asset-zpFkxUqlqAk_4/icons/units/1/shared.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=3 token=47 operation=register owner=units/asset-CJatVAwGuB3_4/1/pathfinder#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=3 token=48 operation=register owner=units/asset-XdowiucArKf_5/1/worker#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=557 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=19 token=316 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=20 token=339 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=558 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=559 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=19 token=317 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=22 token=140 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=7 token=560 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:33 Renderer recovery source unavailable: type=3 token=22 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=318 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=319 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=20 token=340 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=7 token=561 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=327 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=320 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=324 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=22 token=141 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=20 token=341 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=20 token=342 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=22 token=142 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=7 token=562 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=321 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=325 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=7 token=563 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=322 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=326 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=20 token=343 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=7 token=564 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=22 token=143 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=323 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=20 token=344 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=7 token=565 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=330 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=328 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=7 token=566 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=331 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=19 token=329 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=20 token=346 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=20 token=345 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:34 Renderer recovery source unavailable: type=7 token=567 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:35 Renderer recovery source unavailable: type=20 token=347 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:35 Renderer recovery source unavailable: type=7 token=569 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:35 Renderer recovery source unavailable: type=6 token=36 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:35 Renderer recovery source unavailable: type=35 token=29 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:35 Renderer recovery source unavailable: type=22 token=144 operation=register owner= registeredAt=Registrator.cpp:304 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:36 Renderer recovery source unavailable: type=6 token=37 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:36 Renderer recovery source unavailable: type=6 token=38 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:36 Renderer recovery source unavailable: type=35 token=30 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:36 Renderer recovery source unavailable: type=35 token=31 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:36 Renderer recovery source unavailable: type=22 token=145 operation=register owner= registeredAt=Registrator.cpp:304 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:38 Session scene has settled 3914 ms after it was complete, 24105 ms after the session was created; frames that lacked something in between: 14
+2026-12-13 17:05:39 Renderer recovery source unavailable: type=7 token=570 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:39 Renderer recovery source unavailable: type=20 token=348 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:51 Gameplay simulation works on its own thread
+2026-12-13 17:05:51 Renderer recovery source unavailable: type=3 token=80 operation=patch owner=minimapEnvs registeredAt=Registrator.cpp:212 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:51 Renderer recovery source unavailable: type=3 token=81 operation=patch owner=minimapEnvsBig registeredAt=Registrator.cpp:212 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:51 Renderer recovery source unavailable: type=7 token=571 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:51 Renderer recovery source unavailable: type=22 token=146 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:51 Renderer recovery source unavailable: type=20 token=349 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:52 Lag episode: client_processing medium durationMs 503 worstMainLoopMs 99
+2026-12-13 17:05:52 Renderer recovery source unavailable: type=3 token=84 operation=patch owner=factionsMap registeredAt=Registrator.cpp:212 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:05:57 Renderer recovery source unavailable: type=7 token=574 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=3 token=58 operation=register owner=visual texture #5 registeredAt=Registrator.cpp:212 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=7 token=580 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=6 token=40 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=22 token=148 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=19 token=332 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=35 token=33 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=7 token=581 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=22 token=149 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=7 token=582 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=19 token=333 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=7 token=583 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=22 token=150 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=7 token=584 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=7 token=585 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:00 Renderer recovery source unavailable: type=3 token=57 operation=patch owner=visual texture #4 registeredAt=Registrator.cpp:212 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:02 Served outside the simulation by the living gameplay, at its boundary: session.gameplay.command
+2026-12-13 17:06:07 Renderer recovery source unavailable: type=24 token=0 operation=patch owner= registeredAt=Manager.cpp:589 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:12 Renderer recovery source unavailable: type=22 token=151 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:19 Renderer recovery source unavailable: type=7 token=591 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:29 Full screen window minimized: focus is gone
+2026-12-13 17:06:30 Renderer recovery source unavailable: type=20 token=351 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:30 Renderer recovery source unavailable: type=7 token=592 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:32 Full screen window is above all again, cursor captured
+2026-12-13 17:06:32 Renderer recovery source unavailable: type=7 token=594 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:32 Renderer recovery source unavailable: type=20 token=352 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:46 Renderer recovery source unavailable: type=7 token=595 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:52 Renderer recovery source unavailable: type=7 token=596 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:06:57 Renderer recovery source unavailable: type=35 token=34 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:07:02 Renderer recovery source unavailable: type=3 token=59 operation=register owner=ui/asset-zpFkxUqlqAk_2/maps/pings/default.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:07:05 Renderer recovery source unavailable: type=3 token=63 operation=register owner=envs/asset-rmarazpowIi_5/nature/vegetation/tree/live/maple/big#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:07:05 Renderer recovery source unavailable: type=3 token=64 operation=register owner=envs/asset-ODBrsgiAsXd_5/nature/vegetation/tree/live/birch/big#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:07:51 Tick pacing: {"batches":2398,"burstMax":2,"bursts":1,"frames":59988,"lateness":[1,29,174,267,704,586,635,2,1,0,0,0],"latenessMaxMs":189,"latenessP50":75,"latenessP95":100,"latenessP99":100,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":76,"playoutEnabled":true,"resets":0,"snappedMs":136,"snaps":3,"stallMaxMs":189,"stalledFrames":41,"stalledMs":232,"stalls":3,"tickMs":50,"ticks":2399,"windowMs":120001}
+2026-12-13 17:08:00 Renderer recovery source unavailable: type=3 token=65 operation=register owner=envs/asset-TB2DKIhHd1a_5/nature/vegetation/tree/live/maple/medium#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=20 token=353 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=20 token=354 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=7 token=597 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=7 token=598 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=22 token=152 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=35 token=35 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=35 token=36 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:06 Renderer recovery source unavailable: type=22 token=153 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=6 token=41 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=7 token=599 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=22 token=154 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=22 token=155 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=19 token=337 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=22 token=156 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=19 token=338 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:09 Renderer recovery source unavailable: type=7 token=600 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:37 Renderer recovery source unavailable: type=35 token=37 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:47 Renderer recovery source unavailable: type=7 token=601 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:47 Renderer recovery source unavailable: type=6 token=42 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:47 Renderer recovery source unavailable: type=20 token=356 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:47 Renderer recovery source unavailable: type=22 token=157 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:47 Renderer recovery source unavailable: type=19 token=339 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:47 Renderer recovery source unavailable: type=35 token=38 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:47 Renderer recovery source unavailable: type=22 token=158 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:08:59 Renderer recovery source unavailable: type=19 token=340 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:09:07 Renderer recovery source unavailable: type=7 token=602 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:09:07 Renderer recovery source unavailable: type=7 token=603 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:09:07 Renderer recovery source unavailable: type=7 token=604 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:09:51 Tick pacing: {"batches":2400,"burstMax":1,"bursts":0,"frames":59779,"lateness":[1027,129,161,241,269,573,0,0,0,0,0,0],"latenessMaxMs":65,"latenessP50":20,"latenessP95":75,"latenessP99":75,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":76,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":51,"stalledFrames":18,"stalledMs":51,"stalls":1,"tickMs":50,"ticks":2400,"windowMs":120000}
+2026-12-13 17:10:18 Renderer recovery source unavailable: type=3 token=66 operation=register owner=ui/asset-zpFkxUqlqAk_4/icons/units/2/e.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:18 Renderer recovery source unavailable: type=3 token=69 operation=register owner=ui/asset-zpFkxUqlqAk_4/icons/units/2/a.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:30 Renderer recovery source unavailable: type=3 token=70 operation=register owner=envs/asset-2puvug6fm59_4/nature/rock/deposit/metal/iron/deposit#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:31 Renderer recovery source unavailable: type=3 token=71 operation=register owner=envs/asset-dI34AF6xoRf_5/nature/vegetation/tree/live/palm/small#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:33 Renderer recovery source unavailable: type=7 token=605 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:33 Renderer recovery source unavailable: type=6 token=43 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:33 Renderer recovery source unavailable: type=20 token=357 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:33 Renderer recovery source unavailable: type=19 token=341 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:33 Renderer recovery source unavailable: type=35 token=39 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:33 Renderer recovery source unavailable: type=22 token=159 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:10:46 Renderer recovery source unavailable: type=7 token=606 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:26 Renderer recovery source unavailable: type=7 token=607 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:26 Renderer recovery source unavailable: type=20 token=358 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:26 Renderer recovery source unavailable: type=19 token=342 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:26 Renderer recovery source unavailable: type=6 token=44 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:26 Renderer recovery source unavailable: type=35 token=40 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:26 Renderer recovery source unavailable: type=22 token=160 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=7 token=608 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=20 token=359 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=22 token=161 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=19 token=343 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=6 token=45 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=35 token=41 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=6 token=46 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:30 Renderer recovery source unavailable: type=22 token=162 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:46 Renderer recovery source unavailable: type=3 token=72 operation=register owner=envs/asset-iOfozxG1390_5/nature/vegetation/tree/dead/maple/medium#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:49 Renderer recovery source unavailable: type=3 token=73 operation=register owner=envs/asset-RfdSJ39o2K8_4/nature/rock/deposit/stone/deposit#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:51 Tick pacing: {"batches":2400,"burstMax":1,"bursts":0,"frames":59763,"lateness":[1739,10,36,0,203,412,0,0,0,0,0,0],"latenessMaxMs":59,"latenessP50":5,"latenessP95":75,"latenessP99":75,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":110,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":33,"stalledFrames":9,"stalledMs":33,"stalls":1,"tickMs":50,"ticks":2400,"windowMs":120000}
+2026-12-13 17:11:54 Renderer recovery source unavailable: type=20 token=360 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:54 Renderer recovery source unavailable: type=7 token=609 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:54 Renderer recovery source unavailable: type=6 token=47 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:54 Renderer recovery source unavailable: type=19 token=344 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:54 Renderer recovery source unavailable: type=35 token=42 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:54 Renderer recovery source unavailable: type=22 token=163 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=7 token=610 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=7 token=611 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=22 token=164 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=20 token=361 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=20 token=362 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=74 operation=register owner=units/asset-DISVkcIQgP2_7/2/e/tower_archer#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=114 operation=register owner=units/asset-e6GtQNaOKSg_7/2/e/house#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=115 operation=register owner=units/asset-Vi2i6AnBorj_7/2/e/depot#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=116 operation=register owner=units/asset-OYnfZnGfrYg_5/2/e/wall_tower#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=117 operation=register owner=units/asset-4keik6GdLMa_7/2/e/barracks#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=118 operation=register owner=units/asset-R2zXCKqioM2_7/2/e/stable#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=119 operation=register owner=units/asset-FdknOOCDSQg_6/2/e/blacksmith#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=120 operation=register owner=units/asset-eh6YkOZH1fd_6/2/e/pier#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:56 Renderer recovery source unavailable: type=3 token=121 operation=register owner=units/asset-YjNtnwWZVYe_7/2/e/farm#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:11:58 Renderer recovery source unavailable: type=3 token=122 operation=register owner=units/asset-UXdpDf0lvfk_5/2/e/worker#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:14 Renderer recovery source unavailable: type=7 token=612 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:14 Renderer recovery source unavailable: type=20 token=363 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:14 Renderer recovery source unavailable: type=19 token=345 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:18 Renderer recovery source unavailable: type=20 token=364 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:19 Renderer recovery source unavailable: type=3 token=123 operation=register owner=units/asset-K83uBeS7yW7_7/2/e/townhall#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:27 Renderer recovery source unavailable: type=7 token=613 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=6 token=48 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=20 token=365 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=22 token=165 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=19 token=346 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=7 token=614 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=35 token=43 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=22 token=166 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=7 token=615 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:12:34 Renderer recovery source unavailable: type=7 token=616 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:05 Renderer recovery source unavailable: type=3 token=124 operation=register owner=envs/asset-XsbvxCPVT8i_3/nature/vegetation/grass/live/wheat#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:19 Renderer recovery source unavailable: type=3 token=125 operation=register owner=ui/asset-zpFkxUqlqAk_2/icons/damage/piercing.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=7 token=617 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=19 token=347 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=6 token=49 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=20 token=366 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=35 token=44 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=20 token=367 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=7 token=618 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:24 Renderer recovery source unavailable: type=22 token=167 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=6 token=50 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=20 token=368 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=19 token=348 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=7 token=619 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=35 token=45 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=22 token=168 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=6 token=51 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:27 Renderer recovery source unavailable: type=3 token=126 operation=register owner=envs/asset-Iodx7NgBuke_5/nature/vegetation/tree/live/maple/small#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:13:51 Tick pacing: {"batches":2400,"burstMax":1,"bursts":0,"frames":58421,"lateness":[793,72,290,547,698,0,0,0,0,0,0,0],"latenessMaxMs":47,"latenessP50":35,"latenessP95":50,"latenessP99":50,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":93,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":36,"stalledFrames":10,"stalledMs":36,"stalls":1,"tickMs":50,"ticks":2400,"windowMs":120000}
+2026-12-13 17:14:00 Renderer recovery source unavailable: type=3 token=127 operation=register owner=envs/asset-qVZ7tYfENV2_5/nature/vegetation/tree/live/palm/medium#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:05 Renderer recovery source unavailable: type=3 token=128 operation=register owner=units/asset-KXnfvqknKq2_4/animals/tiger/male#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:11 Renderer recovery source unavailable: type=6 token=52 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:11 Renderer recovery source unavailable: type=20 token=369 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:11 Renderer recovery source unavailable: type=19 token=349 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:11 Renderer recovery source unavailable: type=7 token=621 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:11 Renderer recovery source unavailable: type=35 token=46 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:11 Renderer recovery source unavailable: type=22 token=169 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:14:11 Renderer recovery source unavailable: type=19 token=350 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:15:36 Renderer recovery source unavailable: type=3 token=129 operation=register owner=envs/asset-qEEFYgq9dal_5/nature/vegetation/tree/live/birch/small#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:15:51 Tick pacing: {"batches":2400,"burstMax":1,"bursts":0,"frames":53541,"lateness":[1057,154,277,266,560,86,0,0,0,0,0,0],"latenessMaxMs":53,"latenessP50":10,"latenessP95":50,"latenessP99":75,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":85,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":41,"stalledFrames":12,"stalledMs":41,"stalls":1,"tickMs":50,"ticks":2400,"windowMs":120002}
+2026-12-13 17:15:57 Renderer recovery source unavailable: type=3 token=130 operation=register owner=units/asset-KkEez3AA9E3_5/2/e/lance_knight#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:15:57 Renderer recovery source unavailable: type=3 token=131 operation=register owner=units/asset-jm2MJMuWvJ9_5/2/e/archer#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:06 Served outside the simulation by the living gameplay, at its boundary: session.gameplay.sendClientReport
+2026-12-13 17:16:06 Served outside the simulation by the living gameplay, at its boundary: session.gameplay.gameplay.scene.0.units.dumpSpatialSnapshot
+2026-12-13 17:16:07 Lag episode: lua high durationMs 554 worstMainLoopMs 55
+2026-12-13 17:16:07 Lag episode: lua high durationMs 652 worstMainLoopMs 43
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=19 token=352 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=20 token=370 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=22 token=170 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=19 token=351 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=7 token=622 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=7 token=623 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=19 token=353 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=7 token=624 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=19 token=354 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:12 Renderer recovery source unavailable: type=7 token=625 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:16:14 Lag episode: network_jitter medium durationMs 880 worstMainLoopMs 8
+2026-12-13 17:17:02 Renderer recovery source unavailable: type=3 token=51 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:17:02 Renderer recovery source unavailable: type=3 token=140 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:17:11 Renderer recovery source unavailable: type=7 token=626 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:17:11 Renderer recovery source unavailable: type=19 token=355 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:17:51 Tick pacing: {"batches":2396,"burstMax":1,"bursts":0,"frames":55222,"lateness":[398,1,0,0,0,10,28,0,392,1567,0,0],"latenessMaxMs":275,"latenessP50":300,"latenessP95":300,"latenessP99":300,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":298,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":197,"stalledFrames":90,"stalledMs":270,"stalls":2,"tickMs":50,"ticks":2396,"windowMs":120001}
+2026-12-13 17:18:06 Renderer recovery source unavailable: type=6 token=53 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:06 Renderer recovery source unavailable: type=7 token=627 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:06 Renderer recovery source unavailable: type=20 token=371 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:06 Renderer recovery source unavailable: type=19 token=356 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:06 Renderer recovery source unavailable: type=35 token=47 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:06 Renderer recovery source unavailable: type=22 token=171 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:16 Renderer recovery source unavailable: type=6 token=54 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:16 Renderer recovery source unavailable: type=20 token=372 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:16 Renderer recovery source unavailable: type=7 token=628 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:16 Renderer recovery source unavailable: type=35 token=48 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:16 Renderer recovery source unavailable: type=20 token=373 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:28 Renderer recovery source unavailable: type=7 token=629 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:28 Renderer recovery source unavailable: type=20 token=374 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:29 Renderer recovery source unavailable: type=7 token=630 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:18:58 Renderer recovery source unavailable: type=7 token=631 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:31 Renderer recovery source unavailable: type=3 token=67 operation=register owner=units/asset-dvYfmG2ZYlk_5/2/e/lance_knight_heavy#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:33 Renderer recovery source unavailable: type=3 token=68 operation=register owner=envs/asset-goH8eIpssHf_5/nature/vegetation/tree/dead/palm/big#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:34 Renderer recovery source unavailable: type=7 token=632 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:35 Renderer recovery source unavailable: type=7 token=633 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:35 Renderer recovery source unavailable: type=7 token=634 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=7 token=635 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=7 token=636 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=7 token=637 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=19 token=357 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=22 token=172 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=20 token=376 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=22 token=173 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=20 token=375 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=20 token=377 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:47 Renderer recovery source unavailable: type=22 token=174 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:19:51 Tick pacing: {"batches":2402,"burstMax":1,"bursts":0,"frames":46775,"lateness":[0,0,0,45,242,407,442,854,412,0,0,0],"latenessMaxMs":175,"latenessP50":150,"latenessP95":200,"latenessP99":200,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":215,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2402,"windowMs":120000}
+2026-12-13 17:19:54 Renderer recovery source unavailable: type=3 token=77 operation=register owner=units/asset-NKALo5qcq7b_4/animals/alligator#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:20:02 Renderer recovery source unavailable: type=3 token=78 operation=register owner=units/asset-Pe1Y1shlJE7_4/animals/deer#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:26 Renderer recovery source unavailable: type=3 token=132 operation=register owner=units/asset-VBZIhzwA7ta_5/2/e/wall_big#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:51 Tick pacing: {"batches":2399,"burstMax":1,"bursts":0,"frames":44329,"lateness":[1044,96,148,231,0,226,654,0,0,0,0,0],"latenessMaxMs":91,"latenessP50":20,"latenessP95":100,"latenessP99":100,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":247,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":83,"stalledFrames":41,"stalledMs":83,"stalls":1,"tickMs":50,"ticks":2399,"windowMs":120001}
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=7 token=638 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=19 token=358 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=133 operation=register owner=units/asset-IUUHopVWvj6_4/3/ew/longbow#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=134 operation=register owner=units/asset-Y1AHTFO41Xj_6/3/ew/workshop#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=135 operation=register owner=units/asset-gsk4NWwttub_6/3/ew/farm#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=136 operation=register owner=units/asset-kQQfT8R3bPd_6/3/ew/pier#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=137 operation=register owner=units/asset-FPweXVYqKIg_6/3/ew/blacksmith#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=138 operation=register owner=units/asset-dur564T7fK1_6/3/ew/barracks#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=139 operation=register owner=units/asset-HaZIvOXGAVd_4/3/ew/wall_tower#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=145 operation=register owner=units/asset-4Ga0dDYOwDg_6/3/ew/house#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=146 operation=register owner=units/asset-tig14SMbTwf_6/3/ew/depot#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=147 operation=register owner=units/asset-zOTbXW2K8r5_5/3/ew/trebuchet#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=20 token=378 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=3 token=148 operation=register owner=units/asset-ealT70wAe9k_6/3/ew/tower_archer#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=19 token=360 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=19 token=359 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:21:58 Renderer recovery source unavailable: type=7 token=639 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:04 Renderer recovery source unavailable: type=3 token=44 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:08 Renderer recovery source unavailable: type=3 token=149 operation=register owner=units/asset-T1P6BzNGdm8_6/3/ew/townhall#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:08 Renderer recovery source unavailable: type=3 token=150 operation=register owner=units/asset-afZeJ3H9Bt1_5/3/ew/worker1#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:08 Renderer recovery source unavailable: type=3 token=151 operation=register owner=ui/asset-zpFkxUqlqAk_4/icons/units/3/ew.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=7 token=640 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=7 token=641 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=7 token=642 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=19 token=361 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=19 token=362 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=22 token=175 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=19 token=363 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:22 Renderer recovery source unavailable: type=20 token=379 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:25 Renderer recovery source unavailable: type=19 token=364 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:25 Renderer recovery source unavailable: type=7 token=643 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:25 Renderer recovery source unavailable: type=20 token=380 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:25 Renderer recovery source unavailable: type=19 token=365 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:27 Renderer recovery source unavailable: type=19 token=366 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:27 Renderer recovery source unavailable: type=7 token=644 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:27 Renderer recovery source unavailable: type=22 token=176 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:27 Renderer recovery source unavailable: type=20 token=381 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:27 Renderer recovery source unavailable: type=19 token=367 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:55 Renderer recovery source unavailable: type=19 token=368 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:55 Renderer recovery source unavailable: type=20 token=382 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:55 Renderer recovery source unavailable: type=7 token=645 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:22:55 Renderer recovery source unavailable: type=19 token=369 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:02 Renderer recovery source unavailable: type=7 token=646 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:11 Renderer recovery source unavailable: type=3 token=152 operation=register owner=decals/asset-1BkddJBKva0_2/markers/ping_circle/color.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:14 Renderer recovery source unavailable: type=3 token=153 operation=register owner=envs/asset-UTYFLnMcQOb_5/nature/vegetation/tree/dead/birch/big#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:20 [MatchExit] leave applied player 1 moment 1049000
+2026-12-13 17:23:21 Lag episode: lua medium durationMs 691 worstMainLoopMs 35
+2026-12-13 17:23:28 Renderer recovery source unavailable: type=19 token=370 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:28 Renderer recovery source unavailable: type=7 token=647 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:28 Renderer recovery source unavailable: type=20 token=383 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:28 Renderer recovery source unavailable: type=19 token=371 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:32 Renderer recovery source unavailable: type=3 token=154 operation=register owner=ui/asset-zpFkxUqlqAk_4/atlases/unit-buffs-v2.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:33 Renderer recovery source unavailable: type=3 token=155 operation=register owner=ui/asset-zpFkxUqlqAk_2/atlases/elements.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:41 Renderer recovery source unavailable: type=7 token=648 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:51 Tick pacing: {"batches":2400,"burstMax":1,"bursts":0,"frames":41848,"lateness":[1378,78,198,231,200,247,68,0,0,0,0,0],"latenessMaxMs":87,"latenessP50":5,"latenessP95":75,"latenessP99":100,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":256,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":78,"stalledFrames":30,"stalledMs":78,"stalls":1,"tickMs":50,"ticks":2400,"windowMs":120000}
+2026-12-13 17:23:52 Renderer recovery source unavailable: type=19 token=372 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:52 Renderer recovery source unavailable: type=7 token=649 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:52 Renderer recovery source unavailable: type=20 token=384 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:23:52 Renderer recovery source unavailable: type=19 token=373 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:06 Renderer recovery source unavailable: type=7 token=650 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:06 Renderer recovery source unavailable: type=19 token=374 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:06 Renderer recovery source unavailable: type=20 token=385 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:06 Renderer recovery source unavailable: type=19 token=375 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=7 token=651 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=376 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=22 token=177 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=20 token=386 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=377 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=378 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=22 token=178 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=20 token=387 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=7 token=652 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=379 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=380 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=381 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=22 token=179 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=20 token=388 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=7 token=653 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=20 token=389 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=382 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=19 token=383 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=22 token=180 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:10 Renderer recovery source unavailable: type=7 token=654 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:14 Renderer recovery source unavailable: type=7 token=655 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:14 Renderer recovery source unavailable: type=19 token=384 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:14 Renderer recovery source unavailable: type=20 token=390 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:14 Renderer recovery source unavailable: type=19 token=385 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:18 Renderer recovery source unavailable: type=7 token=656 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:18 Renderer recovery source unavailable: type=19 token=386 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:18 Renderer recovery source unavailable: type=20 token=391 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:18 Renderer recovery source unavailable: type=19 token=387 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:24 Renderer recovery source unavailable: type=7 token=657 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:24 Renderer recovery source unavailable: type=19 token=388 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:24 Renderer recovery source unavailable: type=20 token=392 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:24 Renderer recovery source unavailable: type=19 token=389 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:30 Renderer recovery source unavailable: type=3 token=156 operation=register owner=units/asset-CcEX5j9Dx69_4/3/ew/pikeman#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:30 Renderer recovery source unavailable: type=3 token=157 operation=register owner=units/asset-UyHJclpNwhh_6/3/ew/barracks_stable#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:30 Renderer recovery source unavailable: type=3 token=158 operation=register owner=units/asset-TPdMNiQn8nl_6/3/ew/barracks_archery#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:30 Renderer recovery source unavailable: type=3 token=159 operation=register owner=units/asset-ZsHhWRYsCig_6/3/ew/barracks_armory#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:31 Renderer recovery source unavailable: type=20 token=393 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:48 Renderer recovery source unavailable: type=7 token=658 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:48 Renderer recovery source unavailable: type=19 token=390 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:48 Renderer recovery source unavailable: type=20 token=394 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:48 Renderer recovery source unavailable: type=19 token=391 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:24:56 Renderer recovery source unavailable: type=19 token=392 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=7 token=659 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=19 token=393 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=22 token=181 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=20 token=395 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=19 token=394 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=22 token=182 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=20 token=396 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=22 token=183 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=7 token=660 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=19 token=395 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=20 token=397 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=20 token=398 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=7 token=661 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=19 token=396 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=22 token=184 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:11 Renderer recovery source unavailable: type=7 token=662 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:12 Renderer recovery source unavailable: type=19 token=397 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:12 Renderer recovery source unavailable: type=7 token=663 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:12 Renderer recovery source unavailable: type=22 token=185 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:12 Renderer recovery source unavailable: type=20 token=399 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:12 Renderer recovery source unavailable: type=19 token=398 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:49 Renderer recovery source unavailable: type=7 token=664 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:49 Renderer recovery source unavailable: type=19 token=399 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:49 Renderer recovery source unavailable: type=20 token=400 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:49 Renderer recovery source unavailable: type=22 token=186 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:49 Renderer recovery source unavailable: type=7 token=665 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:49 Renderer recovery source unavailable: type=19 token=400 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:49 Renderer recovery source unavailable: type=7 token=666 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:51 Tick pacing: {"batches":2402,"burstMax":1,"bursts":0,"frames":37348,"lateness":[724,96,176,218,250,511,427,0,0,0,0,0],"latenessMaxMs":88,"latenessP50":35,"latenessP95":100,"latenessP99":100,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":191,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2402,"windowMs":120002}
+2026-12-13 17:25:57 Renderer recovery source unavailable: type=19 token=401 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:57 Renderer recovery source unavailable: type=6 token=55 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:57 Renderer recovery source unavailable: type=7 token=667 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:57 Renderer recovery source unavailable: type=20 token=401 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:57 Renderer recovery source unavailable: type=35 token=49 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:57 Renderer recovery source unavailable: type=22 token=187 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:57 Renderer recovery source unavailable: type=19 token=402 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:58 Renderer recovery source unavailable: type=7 token=668 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:58 Renderer recovery source unavailable: type=19 token=403 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:58 Renderer recovery source unavailable: type=20 token=402 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:25:58 Renderer recovery source unavailable: type=19 token=404 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:26:13 Renderer recovery source unavailable: type=3 token=160 operation=register owner=units/asset-OHwYpOTDAk4_7/3/ew/barracks_archery_imp#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:26:33 Renderer recovery source unavailable: type=3 token=21 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:26:36 Renderer recovery source unavailable: type=7 token=669 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:26:40 Renderer recovery source unavailable: type=7 token=670 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:26:40 Renderer recovery source unavailable: type=22 token=188 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:26:40 Renderer recovery source unavailable: type=20 token=403 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:26:49 Renderer recovery source unavailable: type=19 token=405 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:15 Renderer recovery source unavailable: type=3 token=161 operation=register owner=units/asset-ggGVLlJsw27_6/3/ee/townhall#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:26 Renderer recovery source unavailable: type=7 token=671 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:26 Renderer recovery source unavailable: type=20 token=404 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:26 Renderer recovery source unavailable: type=19 token=406 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:26 Renderer recovery source unavailable: type=19 token=407 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:31 Renderer recovery source unavailable: type=19 token=408 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:31 Renderer recovery source unavailable: type=7 token=672 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:31 Renderer recovery source unavailable: type=20 token=405 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:31 Renderer recovery source unavailable: type=22 token=189 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:31 Renderer recovery source unavailable: type=19 token=409 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:27:51 Tick pacing: {"batches":2401,"burstMax":1,"bursts":0,"frames":37103,"lateness":[2385,16,0,0,0,0,0,0,0,0,0,0],"latenessMaxMs":6,"latenessP50":5,"latenessP95":5,"latenessP99":5,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":109,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2401,"windowMs":120003}
+2026-12-13 17:28:32 Renderer recovery source unavailable: type=3 token=162 operation=register owner=envs/asset-RrzJ8ldW6Y9_5/nature/vegetation/tree/dead/maple/big#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:29:00 Renderer recovery source unavailable: type=3 token=163 operation=register owner=ui/asset-zpFkxUqlqAk_4/icons/units/4/shared.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:29:18 Renderer recovery source unavailable: type=3 token=164 operation=register owner=units/asset-0q4kUeKjIEl_4/animals/boar/male#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:29:20 Renderer recovery source unavailable: type=3 token=165 operation=register owner=units/asset-nubCYFYfw12_5/3/ew/musketeer#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:29:20 Renderer recovery source unavailable: type=3 token=166 operation=register owner=units/asset-Am6mhNOtHVk_5/3/ew/grenadier#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:29:51 Tick pacing: {"batches":2401,"burstMax":1,"bursts":0,"frames":37840,"lateness":[1650,418,333,0,0,0,0,0,0,0,0,0],"latenessMaxMs":18,"latenessP50":5,"latenessP95":20,"latenessP99":20,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":100,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2401,"windowMs":120002}
+2026-12-13 17:30:06 Renderer recovery source unavailable: type=19 token=410 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:06 Renderer recovery source unavailable: type=7 token=673 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:06 Renderer recovery source unavailable: type=22 token=190 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:06 Renderer recovery source unavailable: type=20 token=406 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:06 Renderer recovery source unavailable: type=19 token=411 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:44 Renderer recovery source unavailable: type=19 token=412 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:44 Renderer recovery source unavailable: type=7 token=674 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:44 Renderer recovery source unavailable: type=20 token=407 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:44 Renderer recovery source unavailable: type=19 token=413 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:55 Renderer recovery source unavailable: type=7 token=675 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:55 Renderer recovery source unavailable: type=20 token=408 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:55 Renderer recovery source unavailable: type=22 token=191 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:55 Renderer recovery source unavailable: type=19 token=414 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:30:55 Renderer recovery source unavailable: type=19 token=415 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:31:16 Renderer recovery source unavailable: type=3 token=167 operation=register owner=envs/asset-DRV2vdtzjpf_5/nature/vegetation/tree/live/oak/small#ui-icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:31:25 Lag episode: unknown low durationMs 850 worstMainLoopMs 9
+2026-12-13 17:31:40 Renderer recovery source unavailable: type=7 token=676 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:31:40 Renderer recovery source unavailable: type=20 token=409 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:31:46 Renderer recovery source unavailable: type=7 token=677 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:31:46 Renderer recovery source unavailable: type=7 token=678 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:31:51 Tick pacing: {"batches":2395,"burstMax":1,"bursts":0,"frames":35182,"lateness":[875,198,782,18,0,0,0,0,0,522,0,0],"latenessMaxMs":229,"latenessP50":20,"latenessP95":300,"latenessP99":300,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":324,"playoutEnabled":true,"resets":0,"snappedMs":13,"snaps":1,"stallMaxMs":219,"stalledFrames":97,"stalledMs":219,"stalls":1,"tickMs":50,"ticks":2395,"windowMs":120001}
+2026-12-13 17:33:10 Renderer recovery source unavailable: type=3 token=168 operation=register owner=units/asset-MKdvWGWTh8g_5/3/ee/worker1#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:33:44 Renderer recovery source unavailable: type=3 token=169 operation=register owner=units/asset-X8Dv8GHPDI8_4/3/ee/militiaman#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:33:51 Tick pacing: {"batches":2402,"burstMax":1,"bursts":0,"frames":32413,"lateness":[0,0,0,0,0,39,425,764,902,272,0,0],"latenessMaxMs":215,"latenessP50":150,"latenessP95":300,"latenessP99":300,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":243,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2402,"windowMs":120001}
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=170 operation=register owner=units/asset-HOYikN3jVFg_4/5/ranger#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=171 operation=register owner=units/asset-WqKJOz9y11e_6/4/depot#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=172 operation=register owner=units/asset-6zG0G11QFs2_5/4/fr/house#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=173 operation=register owner=units/asset-yYwm3OWMt24_6/4/wall#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=174 operation=register owner=units/asset-FsGWGiygRv7_8/4/barracks#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=175 operation=register owner=units/asset-fYQR1Nfe8Hf_7/4/workshop#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=176 operation=register owner=units/asset-BLSVS1oHWwk_8/4/university#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=177 operation=register owner=units/asset-Y1TbHui3cxk_6/4/aerodrome#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=178 operation=register owner=units/asset-xqdc4LhOAS3_7/4/aaw_heavy#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=179 operation=register owner=units/asset-sTKbVoI81Fl_8/4/tower#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=180 operation=register owner=units/asset-98uXPpATp84_6/4/arsenal#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=181 operation=register owner=units/asset-1eU7OQU7yM8_7/4/dock#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=182 operation=register owner=units/asset-Nde2uzvL3Xa_5/4/farm#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=3 token=183 operation=register owner=units/asset-3Qz04Vtab2i_5/4/mine_iron#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=6 token=56 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:12 Renderer recovery source unavailable: type=35 token=50 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:13 Renderer recovery source unavailable: type=22 token=192 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:16 Renderer recovery source unavailable: type=3 token=184 operation=register owner=units/asset-3amcBu8ZCF2_7/4/fr/townhall#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:16 Renderer recovery source unavailable: type=3 token=185 operation=register owner=units/asset-VKct9w7KPci_5/5/worker#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:34:42 Lag episode: unknown low durationMs 923 worstMainLoopMs 8
+2026-12-13 17:35:16 Renderer recovery source unavailable: type=7 token=680 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:35:16 Renderer recovery source unavailable: type=19 token=416 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:35:16 Renderer recovery source unavailable: type=22 token=193 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:35:16 Renderer recovery source unavailable: type=20 token=410 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:35:16 Renderer recovery source unavailable: type=19 token=417 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:35:51 Tick pacing: {"batches":2398,"burstMax":1,"bursts":0,"frames":28804,"lateness":[0,2,166,238,224,373,0,435,960,0,0,0],"latenessMaxMs":191,"latenessP50":150,"latenessP95":200,"latenessP99":200,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":357,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":178,"stalledFrames":69,"stalledMs":178,"stalls":1,"tickMs":50,"ticks":2398,"windowMs":120003}
+2026-12-13 17:35:55 Renderer recovery source unavailable: type=3 token=186 operation=register owner=units/asset-K0ARcXIi2r8_4/5/soldier#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:36:15 Renderer recovery source unavailable: type=19 token=418 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:15 Renderer recovery source unavailable: type=35 token=51 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:15 Renderer recovery source unavailable: type=7 token=681 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:15 Renderer recovery source unavailable: type=19 token=419 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:15 Renderer recovery source unavailable: type=22 token=194 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:15 Renderer recovery source unavailable: type=20 token=411 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:15 Renderer recovery source unavailable: type=22 token=195 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:15 Renderer recovery source unavailable: type=19 token=420 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:18 Renderer recovery source unavailable: type=7 token=682 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:18 Renderer recovery source unavailable: type=7 token=683 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:18 Renderer recovery source unavailable: type=7 token=684 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:18 Renderer recovery source unavailable: type=20 token=412 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:18 Renderer recovery source unavailable: type=19 token=422 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:18 Renderer recovery source unavailable: type=19 token=421 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:18 Renderer recovery source unavailable: type=22 token=196 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:24 Renderer recovery source unavailable: type=19 token=423 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:24 Renderer recovery source unavailable: type=7 token=685 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:24 Renderer recovery source unavailable: type=22 token=197 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:24 Renderer recovery source unavailable: type=20 token=413 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:24 Renderer recovery source unavailable: type=19 token=424 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:49 Renderer recovery source unavailable: type=7 token=687 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:49 Renderer recovery source unavailable: type=19 token=425 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:49 Renderer recovery source unavailable: type=22 token=198 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:49 Renderer recovery source unavailable: type=20 token=414 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:50 Renderer recovery source unavailable: type=19 token=426 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:37:51 Tick pacing: {"batches":2402,"burstMax":1,"bursts":0,"frames":31846,"lateness":[416,101,181,247,261,398,377,421,0,0,0,0],"latenessMaxMs":126,"latenessP50":50,"latenessP95":150,"latenessP99":150,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":273,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2402,"windowMs":120007}
+2026-12-13 17:38:06 Renderer recovery source unavailable: type=7 token=688 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:06 Renderer recovery source unavailable: type=19 token=427 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:06 Renderer recovery source unavailable: type=22 token=199 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:06 Renderer recovery source unavailable: type=20 token=415 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:06 Renderer recovery source unavailable: type=19 token=428 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:36 Renderer recovery source unavailable: type=7 token=689 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:36 Renderer recovery source unavailable: type=22 token=200 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:36 Renderer recovery source unavailable: type=20 token=416 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:37 Renderer recovery source unavailable: type=7 token=690 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:37 Renderer recovery source unavailable: type=20 token=417 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:37 Renderer recovery source unavailable: type=22 token=201 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:37 Renderer recovery source unavailable: type=19 token=429 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:38:38 Renderer recovery source unavailable: type=19 token=430 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:39:04 Renderer recovery source unavailable: type=3 token=187 operation=register owner=envs/asset-4RlyYqobiJ8_5/nature/water/fish/small#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:39:51 Tick pacing: {"batches":2402,"burstMax":1,"bursts":0,"frames":27631,"lateness":[2388,14,0,0,0,0,0,0,0,0,0,0],"latenessMaxMs":8,"latenessP50":5,"latenessP95":5,"latenessP99":5,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":186,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2402,"windowMs":120004}
+2026-12-13 17:39:52 Mounted parts of the unit skin changed, the container is rebuilt: the skin has 2 the container had 3
+2026-12-13 17:39:52 Mounted parts of the unit skin changed, the container is rebuilt: the skin has 2 the container had 3
+2026-12-13 17:39:52 Mounted parts of the unit skin changed, the container is rebuilt: the skin has 2 the container had 3
+2026-12-13 17:39:52 Mounted parts of the unit skin changed, the container is rebuilt: the skin has 2 the container had 3
+2026-12-13 17:39:52 Mounted parts of the unit skin changed, the container is rebuilt: the skin has 2 the container had 3
+2026-12-13 17:39:52 Mounted parts of the unit skin changed, the container is rebuilt: the skin has 2 the container had 3
+2026-12-13 17:40:34 Renderer recovery source unavailable: type=7 token=691 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:40:34 Renderer recovery source unavailable: type=20 token=418 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:40:34 Renderer recovery source unavailable: type=22 token=202 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:40:34 Renderer recovery source unavailable: type=19 token=431 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:40:34 Renderer recovery source unavailable: type=7 token=692 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:40:34 Renderer recovery source unavailable: type=7 token=693 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:40:48 Lag episode: lua medium durationMs 742 worstMainLoopMs 48
+2026-12-13 17:41:07 Renderer recovery source unavailable: type=6 token=57 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:07 Renderer recovery source unavailable: type=35 token=52 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:07 Renderer recovery source unavailable: type=22 token=203 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=6 token=58 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=19 token=432 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=7 token=694 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=20 token=419 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=22 token=204 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=35 token=53 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=7 token=695 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=22 token=205 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=20 token=420 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=22 token=206 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=19 token=433 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:16 Renderer recovery source unavailable: type=19 token=434 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:21 Renderer recovery source unavailable: type=7 token=696 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:21 Renderer recovery source unavailable: type=20 token=421 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:21 Renderer recovery source unavailable: type=22 token=207 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:21 Renderer recovery source unavailable: type=19 token=435 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:21 Renderer recovery source unavailable: type=19 token=436 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:51 Tick pacing: {"batches":2401,"burstMax":1,"bursts":0,"frames":24308,"lateness":[2257,57,87,0,0,0,0,0,0,0,0,0],"latenessMaxMs":16,"latenessP50":5,"latenessP95":10,"latenessP99":20,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":117,"playoutEnabled":true,"resets":0,"snappedMs":0,"snaps":0,"stallMaxMs":0,"stalledFrames":0,"stalledMs":0,"stalls":0,"tickMs":50,"ticks":2401,"windowMs":120003}
+2026-12-13 17:41:56 Renderer recovery source unavailable: type=19 token=437 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:56 Renderer recovery source unavailable: type=7 token=698 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:56 Renderer recovery source unavailable: type=20 token=422 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:56 Renderer recovery source unavailable: type=22 token=208 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:56 Renderer recovery source unavailable: type=7 token=699 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:56 Renderer recovery source unavailable: type=7 token=700 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:59 Renderer recovery source unavailable: type=3 token=141 operation=register owner=units/asset-Q0ChQswV0aj_3/5/tractor#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:41:59 Renderer recovery source unavailable: type=3 token=142 operation=register owner=units/asset-6xJo01XJkAd_4/5/cannon#icon.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:00 Renderer recovery source unavailable: type=7 token=701 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:00 Renderer recovery source unavailable: type=20 token=423 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:17 [MatchExit] leave applied player 0 moment 2186050
+2026-12-13 17:42:18 Lag episode: lua medium durationMs 720 worstMainLoopMs 35
+2026-12-13 17:42:21 Renderer recovery source unavailable: type=7 token=702 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:21 Renderer recovery source unavailable: type=19 token=438 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:21 Renderer recovery source unavailable: type=22 token=209 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:21 Renderer recovery source unavailable: type=20 token=424 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:21 Renderer recovery source unavailable: type=19 token=439 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:28 [MatchExit] leave applied player 3 moment 2196550
+2026-12-13 17:42:28 Lag episode: lua medium durationMs 703 worstMainLoopMs 35
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=19 token=440 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=7 token=703 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=20 token=425 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=22 token=210 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=6 token=59 operation=register owner= registeredAt=Manager.cpp:1289 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=19 token=441 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=19 token=442 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=19 token=443 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=7 token=704 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=35 token=54 operation=register owner= registeredAt=Manager.cpp:1301 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:29 Renderer recovery source unavailable: type=22 token=211 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=7 token=705 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=20 token=426 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=19 token=444 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=22 token=212 operation=register owner= registeredAt=Registrator.cpp:311 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=19 token=446 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=19 token=445 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=7 token=706 operation=register owner= registeredAt=Manager.cpp:1295 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:42:31 Renderer recovery source unavailable: type=20 token=427 operation=patch owner= registeredAt=Manager.cpp:556 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:43:04 Renderer recovery source unavailable: type=19 token=447 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:43:17 Renderer recovery source unavailable: type=19 token=448 operation=patch owner= registeredAt=Manager.cpp:563 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:43:51 Tick pacing: {"batches":2401,"burstMax":1,"bursts":0,"frames":22781,"lateness":[1513,500,388,0,0,0,0,0,0,0,0,0],"latenessMaxMs":19,"latenessP50":5,"latenessP95":20,"latenessP99":20,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":87,"playoutEnabled":true,"resets":0,"snappedMs":35,"snaps":2,"stallMaxMs":12,"stalledFrames":0,"stalledMs":12,"stalls":1,"tickMs":50,"ticks":2401,"windowMs":120005}
+2026-12-13 17:44:22 [MatchExit] final report submitted winners moment 2311050
+2026-12-13 17:44:23 Lag episode: render medium durationMs 646 worstMainLoopMs 13
+2026-12-13 17:44:25 [MatchExit] results window closed, command available: true
+2026-12-13 17:44:25 Tick pacing: {"batches":683,"burstMax":1,"bursts":0,"frames":7226,"lateness":[668,14,0,1,0,0,0,0,0,0,0,0],"latenessMaxMs":31,"latenessP50":5,"latenessP95":5,"latenessP99":10,"outageMaxMs":0,"outageTicks":0,"outages":0,"playoutDelayMs":0,"playoutEnabled":true,"resets":0,"snappedMs":32,"snaps":1,"stallMaxMs":30,"stalledFrames":0,"stalledMs":30,"stalls":1,"tickMs":50,"ticks":683,"windowMs":34158}
+2026-12-13 17:44:26 Session closed with reason 0
+2026-12-13 17:44:26 Session terminated (reason = 0)
+2026-12-13 17:44:26 Lag episode: lua medium durationMs 332 worstMainLoopMs 302
+2026-12-13 17:44:26 Add task to start session demo
+2026-12-13 17:44:26 Demo seed = 1797183866
+2026-12-13 17:44:26 Decal atlases: 4 candidates, 4 source files
+2026-12-13 17:44:26 Billboard atlases: 1 candidate billboards, 1 source files
+2026-12-13 17:44:26 Loopback session created
+2026-12-13 17:44:26 Decal atlases: admitted 0 decals within 0 RGBA bytes
+2026-12-13 17:44:26 Decal atlases: assembled 0 material pages for 0 decals; RGBA source bytes 0
+2026-12-13 17:44:26 Billboard atlases: planned 0 pages, 0 source files, 0 RGBA bytes (+ mipmaps)
+2026-12-13 17:44:26 Match dependency root 1648022474171081, published Lua mods 10
+2026-12-13 17:44:26 Gameplay session created with version 297.4028.9c3e0bda43a2a73e_29234.13707
+2026-12-13 17:44:26 Using map generator
+2026-12-13 17:44:26 Using gameplay map generator: T1KvZeyfjb0_19
+2026-12-13 17:44:26 Using gameplay modifications: NydmBBD9kr6_7, sicpCjwFVT9_18, s03TBDxfi55_7, JnHcuvqS6ga_12, OLMsqKtYQJ7_17
+2026-12-13 17:44:26 Session is initialized
+2026-12-13 17:44:26 Controlled player: 0
+2026-12-13 17:44:27 Session gameplay sets: unitTypes=152, envTypes=60, projectileTypes=51, researches=156, upgrades=313, buildRules=122, auras=6, terrainLayers=5
+2026-12-13 17:44:27 Waiting for start
+2026-12-13 17:44:27 Using visual map generator: 2mblNMWIsnh_3
+2026-12-13 17:44:30 Using visual modifications: dKsZBCbnhVf_7, mCpWa2x0F7i_9, XmQ2bFO4RWa_8
+2026-12-13 17:44:30 Init visual mods
+2026-12-13 17:44:31 Gameplay readiness waits for the first complete scene frame
+2026-12-13 17:44:31 Session visual sets: unitTypes=152, envTypes=60, projectileTypes=51, decorTypes=6, unitSkins=249, envSkins=100, particleTypes=1085, emitters=1212, emitterGroups=971, appearances=1814, buildRules=122, researches=17, upgrades=38, selectionTypes=1, buffs=1, statusBars=26
+2026-12-13 17:44:31 Session visual content sets: models=1731, skeletons=446, textures=1040, images=962, atlases=13, billboards=25, billboards3D=23, interfaceBillboards=0, decals=51, cubeMaps=1, terrains=1, targets=1, precipitations=1, diagrams=0, lenses=1, droplets=2, texts=0, omniLights=16, spotLights=0
+2026-12-13 17:44:31 Renderer recovery source unavailable: type=3 token=57 operation=register owner=factionsMap registeredAt=Registrator.cpp:212 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:44:36 Session scene is complete 10307 ms after the session was created
+2026-12-13 17:44:36 Scene frame is complete, gameplay readiness reported
+2026-12-13 17:44:36 Gameplay simulation works on its own thread
+2026-12-13 17:44:36 Renderer recovery source unavailable: type=3 token=97 operation=register owner=ui/asset-XiBDULjPRxk_10/medals.png.pack#image.png registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:44:39 Session scene has settled 1081 ms after it was complete, 11388 ms after the session was created; frames that lacked something in between: 2
+2026-12-13 17:44:42 Renderer recovery source unavailable: type=24 token=0 operation=patch owner= registeredAt=Manager.cpp:589 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:44:59 Start request "map editor maps list"
+2026-12-13 17:45:00 End request "Upload my maps list" ok in 377 ms
+2026-12-13 17:45:09 Renderer recovery source unavailable: type=3 token=98 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:45:09 Renderer recovery source unavailable: type=3 token=25 operation=patch owner= registeredAt=Driver.cpp:182 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:45:10 Renderer recovery source unavailable: type=3 token=100 operation=register owner=ui/asset-zpFkxUqlqAk_4/atlases/store.ktx2.pack#image.ktx2 registeredAt=Manager.cpp:1307 reason=temporary upload file has no free blocks [[i]]
+2026-12-13 17:45:15 Full screen window minimized: focus is gone
+2026-12-13 17:59:27 Renderer recovery source unavailable: type=14 token=2 operation=patch owner= registeredAt=Grass.cpp:143 reason=patch journal limit reached [[i]]
+2026-12-13 18:00:55 Model particle stopped; last safe pose retained: rigid body: terrain query rejected: hull footprint outside terrain domain position=(6394.1123,2932.51196,898.888855) rotation=(0.845901728,-0.249459162,0.398655266,0.251583636) scale=0.199999988 terrainVertices=(101,101) cell=64 domainMax=(6400,6400) hullMin=(6386.81055,2924.93335,891.737549) hullMax=(6400.62012,2940.7168,905.44342) scene: 0 model: 1507 birth: 975.55 origin: 4016.26 3318.46 609.878
+2026-12-13 18:23:49 Full screen window is above all again, cursor captured
+2026-12-13 18:23:52 Full screen window minimized: focus is gone
+2026-12-13 18:48:21 Gameplay simulation works on the frame's thread
+2026-12-13 18:48:21 Rethrow unknown exception at: /srv/data/build/engine/workspaces/20261208-213344-605c/src/client/sources/Application/GameApplication/GameApplication.cpp:463 Application::Game::work
+2026-12-13 18:48:21 Rethrow unknown exception at: /srv/data/build/engine/workspaces/20261208-213344-605c/src/client/sources/Core/Application/Bootstrap.h:130 Core::Application::Bootstrap::Driver<Core::Application::Bootstrap::Platform::native, class Application::Render::StartupInfo, class Application::Game>::initApplication
+2026-12-13 18:48:21 Rethrow unknown exception at: /srv/data/build/engine/workspaces/20261208-213344-605c/src/client/sources/main.cpp:344 main
+2026-12-13 18:48:21 Video device failure at Allocate draw descriptors: Vulkan error -2
+2026-12-13 18:48:21 showMessage with caption: [Video device failure] and text: [The video device stopped responding at `Allocate draw descriptors: Vulkan error -2`. The game has to close. You can report this error via Steam discussions or Discord.]
+2026-12-13 18:48:48 Main loop hiccups over the session: 1 of them the worst 2030 ms, total 2030 ms
+2026-12-13 18:48:48 Application destroying
+2026-12-13 18:48:48 Render game destroying
+2026-12-13 18:48:49 Slow frames over the session: 8, the worst one 5316 ms 
+2026-12-13 18:48:49 Window releasing
+2026-12-13 18:48:49 Window destroying
+2026-12-13 18:48:49 Network layer releasing
